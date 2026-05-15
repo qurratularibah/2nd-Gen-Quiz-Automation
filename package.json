@@ -1,0 +1,25 @@
+{
+  "name": "2nd-gen-quiz-automation-project",
+  "version": "1.0.0",
+  "description": "Playwright automation for Pandai 2nd Gen Quiz checks",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "codegen:themes": "playwright codegen https://app.pandai.org/mastersettings/topics",
+    "codegen:student": "playwright codegen https://app.pandai.org/app/quiz/kssr-bm",
+    "chrome:debug": "powershell -ExecutionPolicy Bypass -File .\\scripts\\open-chrome-debug.ps1",
+    "check:themes": "node .\\scripts\\check-themes-cdp.js",
+    "check:themes:batch": "node .\\scripts\\check-themes-batch-cdp.js",
+    "check:student:batch": "node .\\scripts\\check-student-view-batch-cdp.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.59.1"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2"
+  }
+}
